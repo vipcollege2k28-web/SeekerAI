@@ -1,0 +1,83 @@
+/* assets/style.css */
+
+/* Material Design Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Roboto', sans-serif;
+}
+
+/* App Bar styling */
+.app-bar {
+    background-color: #6200ea;
+    color: white;
+    padding: 15px 20px;
+    margin-bottom: 2rem;
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    top: 0;
+    z-index: 999;
+}
+
+.app-bar h2 {
+    margin: 0;
+    font-weight: 500;
+}
+
+/* Native Mobile Cards */
+div[data-testid="stVerticalBlock"] div[data-testid="stVerticalBlock"] {
+    background-color: var(--background-color, #ffffff);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    margin-bottom: 15px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+div[data-testid="stVerticalBlock"] div[data-testid="stVerticalBlock"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Buttons (Material) */
+.stButton > button {
+    background-color: #6200ea !important;
+    color: white !important;
+    border-radius: 8px !important;
+    padding: 10px 24px !important;
+    font-weight: 500 !important;
+    border: none !important;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+.stButton > button:hover {
+    background-color: #3700b3 !important;
+}
+
+.stButton > button:active {
+    background-color: #0100ca !important;
+}
+
+/* Input Fields */
+.stTextInput > div > div > input,
+.stPasswordInput > div > div > input {
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    padding: 12px;
+}
+
+/* Dark mode tweaks via streamlit class injection or prefers-color-scheme if natively overriding */
+@media (prefers-color-scheme: dark) {
+    div[data-testid="stVerticalBlock"] div[data-testid="stVerticalBlock"] {
+        background-color: #1e1e1e;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    
+    .stTextInput > div > div > input,
+    .stPasswordInput > div > div > input {
+        border-color: #333;
+        background-color: #2c2c2c;
+        color: white;
+    }
+}
