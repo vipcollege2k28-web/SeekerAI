@@ -1,0 +1,2 @@
+# SeekerAI
+MIT-WPU Hackathon 
